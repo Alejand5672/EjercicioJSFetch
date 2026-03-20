@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+#contenedor {
+    border: 1px solid black;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: blue;
+    color: white;
+    padding: 5px;
+    margin: 3px;
+    border-radius: 5px;
+}
